@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-19",
+  "generatedAt": "2026-10-26",
   "teamTotalsSnapshot": "Liquipedia Organization Money Ranking, indexed 2026-02",
   "teamTotals": {
     "1246": 47851,
@@ -40,13 +40,79 @@
   "annualOverrides": {},
   "records": [
     {
+      "date": "2026-10-25",
+      "team": "TYLOO",
+      "place": "21st",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 0,
+      "prizeRaw": "-",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/TYLOO/Results"
+    },
+    {
+      "date": "2026-10-25",
+      "team": "Petrichor Road",
+      "place": "8th",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 2000.0,
+      "prizeRaw": "$2,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/Petrichor_Road/Results"
+    },
+    {
+      "date": "2026-10-25",
+      "team": "JD Gaming",
+      "place": "5th",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 6000.0,
+      "prizeRaw": "$6,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/JD_Gaming"
+    },
+    {
+      "date": "2026-10-25",
+      "team": "Four Angry Men",
+      "place": "14th",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 1000.0,
+      "prizeRaw": "$1,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/Four_Angry_Men/Results"
+    },
+    {
+      "date": "2026-10-25",
+      "team": "Anyone's Legend",
+      "place": "19th",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 0,
+      "prizeRaw": "-",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/Anyone's_Legend/Results"
+    },
+    {
+      "date": "2026-10-25",
+      "team": "17 Gaming",
+      "place": "22nd",
+      "tier": "A-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series 2",
+      "prize": 0,
+      "prizeRaw": "-",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_2",
+      "source": "https://liquipedia.net/pubg/17_Gaming/Results"
+    },
+    {
       "date": "2026-10-18",
       "team": "TYLOO",
       "place": "11th",
       "tier": "A-Tier",
       "event": "PUBG Global Series 2026 Circuit 4 Series 1",
-      "prize": 0,
-      "prizeRaw": "-",
+      "prize": 1000.0,
+      "prizeRaw": "$1,000",
       "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_1",
       "source": "https://liquipedia.net/pubg/TYLOO/Results"
     },
@@ -89,8 +155,8 @@
       "place": "3rd",
       "tier": "A-Tier",
       "event": "PUBG Global Series 2026 Circuit 4 Series 1",
-      "prize": 10000.0,
-      "prizeRaw": "$10,000",
+      "prize": 12000.0,
+      "prizeRaw": "$12,000",
       "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_1",
       "source": "https://liquipedia.net/pubg/17_Gaming/Results"
     },
@@ -148,17 +214,6 @@
       "prizeRaw": "$19,737",
       "eventUrl": "https://liquipedia.net/pubg/PUBG_Champions_League/2026/Autumn",
       "source": "https://liquipedia.net/pubg/NewHappy/Results"
-    },
-    {
-      "date": "2026-09-27",
-      "team": "JD Gaming",
-      "place": "15th",
-      "tier": "A-Tier",
-      "event": "PUBG Champions League 2026: Autumn",
-      "prize": 3575.0,
-      "prizeRaw": "$3,575",
-      "eventUrl": "https://liquipedia.net/pubg/PUBG_Champions_League/2026/Autumn",
-      "source": "https://liquipedia.net/pubg/JD_Gaming"
     },
     {
       "date": "2026-09-27",
@@ -16132,7 +16187,7 @@
     {
       "team": "17 Gaming",
       "status": "ok",
-      "records": 118,
+      "records": 119,
       "page": "17 Gaming"
     },
     {
@@ -16144,7 +16199,7 @@
     {
       "team": "Anyone's Legend",
       "status": "ok",
-      "records": 39,
+      "records": 40,
       "page": "Anyone's Legend"
     },
     {
@@ -16186,7 +16241,7 @@
     {
       "team": "Four Angry Men",
       "status": "ok",
-      "records": 149,
+      "records": 150,
       "page": "Four Angry Men"
     },
     {
@@ -16252,7 +16307,7 @@
     {
       "team": "Petrichor Road",
       "status": "ok",
-      "records": 112,
+      "records": 113,
       "page": "Petrichor Road"
     },
     {
@@ -16300,7 +16355,7 @@
     {
       "team": "TYLOO",
       "status": "ok",
-      "records": 89,
+      "records": 90,
       "page": "TYLOO"
     },
     {
