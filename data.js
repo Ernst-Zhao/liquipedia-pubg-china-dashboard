@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "generatedAt": "2026-10-26",
+  "generatedAt": "2026-11-02",
   "teamTotalsSnapshot": "Liquipedia Organization Money Ranking, indexed 2026-02",
   "teamTotals": {
     "1246": 47851,
@@ -39,6 +39,72 @@ window.dashboardData = {
   },
   "annualOverrides": {},
   "records": [
+    {
+      "date": "2026-11-01",
+      "team": "TYLOO",
+      "place": "15th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 4000.0,
+      "prizeRaw": "$4,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/TYLOO/Results"
+    },
+    {
+      "date": "2026-11-01",
+      "team": "Petrichor Road",
+      "place": "17th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 0,
+      "prizeRaw": "-",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/Petrichor_Road/Results"
+    },
+    {
+      "date": "2026-11-01",
+      "team": "JD Gaming",
+      "place": "11th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 7000.0,
+      "prizeRaw": "$7,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/JD_Gaming"
+    },
+    {
+      "date": "2026-11-01",
+      "team": "Four Angry Men",
+      "place": "8th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 8000.0,
+      "prizeRaw": "$8,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/Four_Angry_Men/Results"
+    },
+    {
+      "date": "2026-11-01",
+      "team": "Anyone's Legend",
+      "place": "18th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 0,
+      "prizeRaw": "-",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/Anyone's_Legend/Results"
+    },
+    {
+      "date": "2026-11-01",
+      "team": "17 Gaming",
+      "place": "5th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Series 2026 Circuit 4 Series Final",
+      "prize": 15000.0,
+      "prizeRaw": "$15,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Series/2026/Circuit_4/Series_Final",
+      "source": "https://liquipedia.net/pubg/17_Gaming/Results"
+    },
     {
       "date": "2026-10-25",
       "team": "TYLOO",
@@ -14616,17 +14682,6 @@ window.dashboardData = {
     },
     {
       "date": "2018-10-19",
-      "team": "JD Gaming",
-      "place": "8th",
-      "tier": "A-Tier",
-      "event": "Huya Tianming Cup 2018",
-      "prize": 2998.0,
-      "prizeRaw": "$2,998",
-      "eventUrl": "https://liquipedia.net/pubg/Huya/Tianming_Cup",
-      "source": "https://liquipedia.net/pubg/JD_Gaming"
-    },
-    {
-      "date": "2018-10-19",
       "team": "Four Angry Men",
       "place": "6th",
       "tier": "A-Tier",
@@ -16187,7 +16242,7 @@ window.dashboardData = {
     {
       "team": "17 Gaming",
       "status": "ok",
-      "records": 119,
+      "records": 120,
       "page": "17 Gaming"
     },
     {
@@ -16199,7 +16254,7 @@ window.dashboardData = {
     {
       "team": "Anyone's Legend",
       "status": "ok",
-      "records": 40,
+      "records": 41,
       "page": "Anyone's Legend"
     },
     {
@@ -16241,7 +16296,7 @@ window.dashboardData = {
     {
       "team": "Four Angry Men",
       "status": "ok",
-      "records": 150,
+      "records": 151,
       "page": "Four Angry Men"
     },
     {
@@ -16307,7 +16362,7 @@ window.dashboardData = {
     {
       "team": "Petrichor Road",
       "status": "ok",
-      "records": 113,
+      "records": 114,
       "page": "Petrichor Road"
     },
     {
@@ -16355,7 +16410,7 @@ window.dashboardData = {
     {
       "team": "TYLOO",
       "status": "ok",
-      "records": 90,
+      "records": 91,
       "page": "TYLOO"
     },
     {
