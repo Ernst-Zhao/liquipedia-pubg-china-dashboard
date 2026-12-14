@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-14",
   "teamTotalsSnapshot": "Liquipedia Organization Money Ranking, indexed 2026-02",
   "teamTotals": {
     "1246": 47851,
@@ -52,6 +52,28 @@ window.dashboardData = {
     },
     {
       "date": "2026-12-13",
+      "team": "JD Gaming",
+      "place": "8th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Championship 2026",
+      "prize": 50000.0,
+      "prizeRaw": "$50,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2026",
+      "source": "https://liquipedia.net/pubg/JD_Gaming"
+    },
+    {
+      "date": "2026-12-13",
+      "team": "Four Angry Men",
+      "place": "2nd",
+      "tier": "S-Tier",
+      "event": "PUBG Global Championship 2026",
+      "prize": 180000.0,
+      "prizeRaw": "$180,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2026",
+      "source": "https://liquipedia.net/pubg/Four_Angry_Men/Results"
+    },
+    {
+      "date": "2026-12-13",
       "team": "EDward Gaming",
       "place": "20th",
       "tier": "S-Tier",
@@ -60,6 +82,28 @@ window.dashboardData = {
       "prizeRaw": "$10,000",
       "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2026",
       "source": "https://liquipedia.net/pubg/EDward_Gaming"
+    },
+    {
+      "date": "2026-12-13",
+      "team": "Anyone's Legend",
+      "place": "16th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Championship 2026",
+      "prize": 15000.0,
+      "prizeRaw": "$15,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2026",
+      "source": "https://liquipedia.net/pubg/Anyone's_Legend/Results"
+    },
+    {
+      "date": "2026-12-13",
+      "team": "17 Gaming",
+      "place": "11th",
+      "tier": "S-Tier",
+      "event": "PUBG Global Championship 2026",
+      "prize": 20000.0,
+      "prizeRaw": "$20,000",
+      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2026",
+      "source": "https://liquipedia.net/pubg/17_Gaming/Results"
     },
     {
       "date": "2026-11-01",
@@ -1567,17 +1611,6 @@ window.dashboardData = {
       "prizeRaw": "$21,190",
       "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2025",
       "source": "https://liquipedia.net/pubg/Change_The_Game/Results"
-    },
-    {
-      "date": "2025-12-03",
-      "team": "JD Gaming",
-      "place": "31st",
-      "tier": "S-Tier",
-      "event": "PUBG Global Championship 2025",
-      "prize": 11831.0,
-      "prizeRaw": "$11,831",
-      "eventUrl": "https://liquipedia.net/pubg/PUBG_Global_Championship/2025",
-      "source": "https://liquipedia.net/pubg/JD_Gaming"
     },
     {
       "date": "2025-12-03",
@@ -16253,7 +16286,7 @@ window.dashboardData = {
     {
       "team": "17 Gaming",
       "status": "ok",
-      "records": 120,
+      "records": 121,
       "page": "17 Gaming"
     },
     {
@@ -16265,7 +16298,7 @@ window.dashboardData = {
     {
       "team": "Anyone's Legend",
       "status": "ok",
-      "records": 41,
+      "records": 42,
       "page": "Anyone's Legend"
     },
     {
@@ -16307,7 +16340,7 @@ window.dashboardData = {
     {
       "team": "Four Angry Men",
       "status": "ok",
-      "records": 151,
+      "records": 152,
       "page": "Four Angry Men"
     },
     {
